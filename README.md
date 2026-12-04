@@ -50,3 +50,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/955/` — the "Plans and progress" page (#918).
 - `pr/988/` — X-Wing on the security page (#972).
 - `pr/991/` — the Android 11 minimum (#986).
+- `pr/992/` — partner and newsletter counts on the admin page (#944, #945), seeded data.
