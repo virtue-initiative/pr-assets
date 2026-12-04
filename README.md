@@ -47,3 +47,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/645/` — client usability fixes on Mac and iOS (#630, #631, #633, #634).
 - `pr/954/` — the custom server URL on the sign-in form (#953).
 - `pr/977/` — the page in "Report an issue" (#946).
+- `pr/955/` — the "Plans and progress" page (#918).
