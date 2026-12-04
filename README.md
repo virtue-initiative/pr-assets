@@ -48,3 +48,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/954/` — the custom server URL on the sign-in form (#953).
 - `pr/977/` — the page in "Report an issue" (#946).
 - `pr/955/` — the "Plans and progress" page (#918).
+- `pr/988/` — X-Wing on the security page (#972).
