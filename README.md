@@ -49,3 +49,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/977/` — the page in "Report an issue" (#946).
 - `pr/955/` — the "Plans and progress" page (#918).
 - `pr/988/` — X-Wing on the security page (#972).
+- `pr/991/` — the Android 11 minimum (#986).
