@@ -52,3 +52,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/991/` — the Android 11 minimum (#986).
 - `pr/992/` — partner and newsletter counts on the admin page (#944, #945), seeded data.
 - `pr/999/` — the three new shipped items on the "Plans and progress" page (0.1.10).
+- `pr/1000/` — the 0.1.10 release notes post.
