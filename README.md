@@ -58,3 +58,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1004/` — `virtue` shell completion (#997), output from a test container.
 - `pr/780/` — Android disclosure and permissions steps in both builds (#780), stock emulator.
 - `pr/780/` — Android disclosure and permissions steps in both builds (#780), stock emulator.
+- `pr/950/` — the Installed apps wording in the Android setup steps, signed out.
