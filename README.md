@@ -56,3 +56,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1005/` — editing an announcement on the admin page (#996), test data.
 - `pr/1007/` — the no-email warning on issue reports (#1002), made-up text.
 - `pr/1004/` — `virtue` shell completion (#997), output from a test container.
+- `pr/780/` — Android disclosure and permissions steps in both builds (#780), stock emulator.
