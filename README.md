@@ -54,3 +54,5 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/999/` — the three new shipped items on the "Plans and progress" page (0.1.10).
 - `pr/1000/` — the 0.1.10 release notes post.
 - `pr/1005/` — editing an announcement on the admin page (#996), test data.
+- `pr/1007/` — the no-email warning on issue reports (#1002), made-up text.
+- `pr/1004/` — `virtue` shell completion (#997), output from a test container.
