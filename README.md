@@ -60,3 +60,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/780/` — Android disclosure and permissions steps in both builds (#780), stock emulator.
 - `pr/950/` — the Installed apps wording in the Android setup steps, signed out.
 - `pr/959/` — a new API error message on the web sign-in page (#959), made-up address.
+- `pr/1016/` — the iOS Report an Issue sheet with the capsule Send Report button (#1016), signed out, example text.
