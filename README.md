@@ -62,3 +62,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/959/` — a new API error message on the web sign-in page (#959), made-up address.
 - `pr/1016/` — the iOS Report an Issue sheet with the capsule Send Report button (#1016), signed out, example text.
 - `pr/1019/` — the status headline on Windows, Android and macOS setup (#1019), dev@dev.com test account.
+- `pr/1018/` — sign-in errors (wrong password, server unreachable) on Android, Windows and iOS (#1018), dev@dev.com test account, local stack.
