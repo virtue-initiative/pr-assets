@@ -65,3 +65,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1018/` — sign-in errors (wrong password, server unreachable) on Android, Windows, macOS and iOS (#1018), dev@dev.com test account, local stack.
 - `pr/1023/` — monitoring paused, still paused after a restart, and resumed, on Windows, macOS, Android and iOS (#1023), dev@dev.com test account.
 - `pr/1029/` — the help pages' contact box before and after "Copy email address" (#1029), local site preview.
+- `pr/924/` — Google Play phone screenshots (1080×1920) and the 1024×500 feature graphic (#924), emulator against a local stack, seeded test account renamed to sam@example.com.
