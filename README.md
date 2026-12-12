@@ -70,3 +70,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1033/`: the Android Licenses menu item and screen (#1033), emulator.
 - `pr/1035/`: the Windows Licenses menu item and page (#1035), Windows VM, signed out.
 - `pr/1034/`: the macOS and iOS Licenses screens and their menu entries (#1034), dev builds on the test Mac and iOS Simulator.
+- `pr/1036/`: the web app's Devices page with a 0.1.10 Android client and a branch Windows build both online after removing the hash server (#1036), local dev stack, seeded dev data.
