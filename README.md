@@ -69,3 +69,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1032/`: the website's third party licenses page, with the website and web app sections, and its footer link (#1032), local site preview.
 - `pr/1033/`: the Android Licenses menu item and screen (#1033), emulator.
 - `pr/1035/`: the Windows Licenses menu item and page (#1035), Windows VM, signed out.
+- `pr/1034/`: the macOS and iOS Licenses screens and their menu entries (#1034), dev builds on the test Mac and iOS Simulator.
