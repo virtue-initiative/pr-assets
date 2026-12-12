@@ -68,3 +68,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/924/` — Google Play phone screenshots (1080×1920) and the 1024×500 feature graphic (#924), emulator against a local stack, seeded test account renamed to sam@example.com.
 - `pr/1032/`: third party licenses pages on the website and web app (#1032)
 - `pr/1033/`: the Android Licenses menu item and screen (#1033), emulator.
+- `pr/1035/`: the Windows Licenses menu item and page (#1035), Windows VM, signed out.
