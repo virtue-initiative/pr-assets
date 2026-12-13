@@ -73,3 +73,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1036/`: the web app's Devices page with a 0.1.10 Android client and a branch Windows build both online after removing the hash server (#1036), local dev stack, seeded dev data.
 - `pr/1037/`: Android and Windows apps after upgrading to the encrypted state file (still signed in) and after damaging it (signed out) (#1037), dev builds on the test emulator and VM, local dev stack.
 - `pr/1041/`: the sign-in form with a wrong-password error directly below the Sign in button on Android, iOS, macOS and Windows (#1041), dev builds on the test devices, dev account.
+- `pr/1042/`: every expandable section closed and open on Android, iOS, macOS and Windows (#1042), dev builds on the test devices, dev account.
