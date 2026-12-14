@@ -75,3 +75,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1041/`: the sign-in form with a wrong-password error directly below the Sign in button on Android, iOS, macOS and Windows (#1041), dev builds on the test devices, dev account.
 - `pr/1042/`: every expandable section closed and open on Android, iOS, macOS and Windows (#1042), dev builds on the test devices, dev account.
 - `pr/781/`: iOS Simulator (iOS 18.6) dev build of #781 after merging staging: consent alert, sign-in error, Advanced, footer links, menu and Delete Account, dev account.
+- `pr/1045/`: the new sign-out confirmation on the Windows VM and the Android emulator, dev builds with the dev account.
