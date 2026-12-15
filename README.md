@@ -77,3 +77,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/781/`: iOS Simulator (iOS 18.6) dev build of #781 after merging staging: consent alert, sign-in error, Advanced, footer links, menu and Delete Account, dev account.
 - `pr/1045/`: the new sign-out confirmation on the Windows VM and the Android emulator, dev builds with the dev account.
 - `pr/1050/`: the admin page Versions section (#1050) on a local stack with seeded data, dev account.
+- `pr/1051/`: the home page features table with its two new rows (#1051), local landing dev server.
