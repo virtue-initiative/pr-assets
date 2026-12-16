@@ -78,3 +78,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1045/`: the new sign-out confirmation on the Windows VM and the Android emulator, dev builds with the dev account.
 - `pr/1050/`: the admin page Versions section (#1050) on a local stack with seeded data, dev account.
 - `pr/1051/`: the home page features table with its two new rows (#1051), local landing dev server.
+- `pr/devices-last-batch/`: the Devices page with Last upload from `last_batch_at`, local stack with seeded data, dev account.
