@@ -80,3 +80,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1051/`: the home page features table with its two new rows (#1051), local landing dev server.
 - `pr/devices-last-batch/`: the Devices page with Last upload from `last_batch_at`, local stack with seeded data, dev account.
 - `pr/855-ios-signout/`: iOS Simulator Status Details before signing out (last page www.iana.org) and after signing back in (no last page, extension still On) (#855), dev build, local stack, dev account.
+- `pr/1060-device-link/` — signing in and signing up from a device (#1060).
