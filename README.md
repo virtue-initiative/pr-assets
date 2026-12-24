@@ -82,3 +82,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/855-ios-signout/`: iOS Simulator Status Details before signing out (last page www.iana.org) and after signing back in (no last page, extension still On) (#855), dev build, local stack, dev account.
 - `pr/1060-device-link/` — signing in and signing up from a device (#1060).
 - `pr/1080/`: the Protected Screen log entry and report, and the Android disclosure and What Virtue monitors screens (#1080), local stack with seeded data, dev account, emulator.
+- `pr/1086/`: the Windows sign-in form with typed text (#1086), Windows VM, dev account.
