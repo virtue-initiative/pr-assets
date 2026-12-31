@@ -84,3 +84,4 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1080/`: the Protected Screen log entry and report, and the Android disclosure and What Virtue monitors screens (#1080), local stack with seeded data, dev account, emulator.
 - `pr/1086/`: the Windows sign-in form with typed text (#1086), Windows VM, dev account.
 - `pr/play-disclosure/`: the new Android Accessibility disclosure, also on a small phone and with large text, dev build on the test emulator, signed out.
+- `pr/blur-when-text-unread/`: screenshots as sent when text recognition works, when it fails today and when it fails after the change, made-up text and shapes only.
