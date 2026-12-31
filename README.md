@@ -85,3 +85,5 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/1086/`: the Windows sign-in form with typed text (#1086), Windows VM, dev account.
 - `pr/play-disclosure/`: the new Android Accessibility disclosure, also on a small phone and with large text, dev build on the test emulator, signed out.
 - `pr/blur-when-text-unread/`: screenshots as sent when text recognition works, when it fails today and when it fails after the change, made-up text and shapes only.
+- `pr/tell-partners-account-deleted/`: the account deleted email and the delete dialog, local stack, made-up names.
+- `pr/honest-monitoring-wording/`: DNS check settings, help pages and privacy policy, local stack.
