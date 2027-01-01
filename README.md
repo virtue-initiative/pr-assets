@@ -87,5 +87,6 @@ they're small, and leaving them keeps merged PRs readable.
 - `pr/blur-when-text-unread/`: screenshots as sent when text recognition works, when it fails today and when it fails after the change, made-up text and shapes only.
 - `pr/tell-partners-account-deleted/`: the account deleted email and the delete dialog, local stack, made-up names.
 - `pr/honest-monitoring-wording/`: DNS check settings, help pages and privacy policy, local stack.
+- `pr/1109/` — "logs" renamed to "activity" in the web app, seeded data.
 - `pr/1110/` — a failed device save shown inside its dialog, seeded data.
 - `pr/1111/` — partner Remove position and Partners loading state, seeded and mocked data.
